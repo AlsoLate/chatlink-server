@@ -10,7 +10,7 @@ ChatLink 聊天服务器 — 为 ChatLink Minecraft 客户端 Mod 提供聊天�
 
 - Java 21+
 
-1. 下载 [最新版本](https://github.com/xingdu/chatlink-server/releases/latest) 的 `chatlink-server-*.jar`
+1. 下载 [最新版本](https://github.com/AlsoLate/chatlink-server/releases/latest) 的 `chatlink-server-*.jar`
 2. 运行：
 
 ```bash
@@ -101,12 +101,12 @@ Windows 用户可直接双击 `start.bat`。
 - 域中无玩家时自动删除
 - 玩家断开时自动离开当前域
 
-详细 JSON 格式见客户端项目的 [protocol-spec.md](https://github.com/xingdu/chatlink/blob/main/docs/protocol-spec.md)。
+详细 JSON 格式见客户端项目的 [protocol-spec.md](https://github.com/AlsoLate/chatlink/blob/main/docs/protocol-spec.md)。
 
 ## 构建
 
 ```bash
-git clone https://github.com/xingdu/chatlink-server.git
+git clone https://github.com/AlsoLate/chatlink-server.git
 cd chatlink-server
 ./gradlew build
 ```
